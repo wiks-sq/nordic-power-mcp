@@ -1,0 +1,5 @@
+# Nordic Power Prices MCP
+> Free remote MCP server with day-ahead electricity spot prices for Finland, Estonia, Latvia and Lithuania (data: Elering / Nord Pool).
+- Endpoint (streamable HTTP): https://nordicpower.marginnotes.me/mcp
+- Tools: price_now, prices_for_day, cheapest_hours, cost_estimate
+- Args: zone (fi, ee, lv, lt; default fi), include_vat (default true)
