@@ -1,5 +1,7 @@
 # Nordic Power Prices: MCP server for Finland and Baltic electricity spot prices
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-wiks-sq-nordic-power-mcp-8e33ed0c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-wiks-sq-nordic-power-mcp-8e33ed0c)
+
 Ask your AI assistant what electricity costs right now in Finland, Estonia, Latvia or Lithuania, and when the cheapest hours are. Data: day-ahead spot prices from the public Elering API (Nord Pool).
 
 **Endpoint (streamable HTTP):** `https://nordicpower.marginnotes.me/mcp` · [Website](https://nordicpower.marginnotes.me/) · free, no account
