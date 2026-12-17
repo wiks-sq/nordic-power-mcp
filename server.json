@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "me.marginnotes.nordicpower/nordic-power",
+  "title": "Nordic Power Prices",
+  "description": "Electricity spot prices for Finland, Estonia, Latvia, Lithuania: now, hourly, cheapest hours.",
+  "version": "1.0.0",
+  "websiteUrl": "https://nordicpower.marginnotes.me/",
+  "remotes": [{"type": "streamable-http", "url": "https://nordicpower.marginnotes.me/mcp"}]
+}
